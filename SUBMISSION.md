@@ -4,7 +4,7 @@ Claim: k(4,4) >= 35, improving the 34 <= k(4,4) <= 50 bounds found in sources ch
 
 Proof sketch: `witness.json` in the repository is an oriented graph on 34 vertices, 295 arcs, with no independent 4-set and no transitive tournament on 4 vertices (found by SAT, CaDiCaL; witness checked independently).
 
-How to check: `python3 verify.py` (stdlib only) checks all 4-sets and ordered 4-tuples, plus negative controls. Repository: REPO_URL
+How to check: `python3 verify.py` (stdlib only) checks all 4-sets and ordered 4-tuples, plus negative controls. Repository: https://github.com/davidbp87-droid/erdos-112-k44-lower-bound
 
 Novelty: checked 24 Dec 2026 against erdosproblemaday/problem/112 (Dec 2026 updates concern other values), the forum thread and web/Zenodo searches; no k(4,4) >= 35 found. Bounded negative search, not a proof of priority.
 
